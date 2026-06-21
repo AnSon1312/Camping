@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "The Stuga",
+        "image": "./assets/images/catalog/image1.jpg",
+        "price": "$36/night",
+        "description": "A cozy Swedish-style stuga nestled in a peaceful pine forest. Perfect for a weekend getaway with stunning views of the northern lights.",
+        "location": "Swedish Lapland, Sweden",
+        "rating": 4.8,
+        "activities": ["Hiking", "Stargazing", "Fishing", "Kayaking"],
+        "amenities": ["Wood stove", "Outdoor shower", "Kitchenette", "Fire pit"],
+        "capacity": "2 guests"
+    },
+    {
+        "id": 2,
+        "name": "Tiny Cabin in the mountains",
+        "image": "./assets/images/catalog/image2.jpg",
+        "price": "$36/night",
+        "description": "A charming tiny cabin perched on a mountainside with panoramic alpine views. Wake up to fresh mountain air and breathtaking sunrises.",
+        "location": "Rocky Mountains, Colorado",
+        "rating": 4.9,
+        "activities": ["Mountain biking", "Trail running", "Bird watching", "Photography"],
+        "amenities": ["Heating", "Mini kitchen", "Deck", "BBQ grill"],
+        "capacity": "2 guests"
+    },
+    {
+        "id": 3,
+        "name": "Dragonfly Tiny Cabin",
+        "image": "./assets/images/catalog/image3.jpg",
+        "price": "$36/night",
+        "description": "A whimsical tiny cabin surrounded by wildflower meadows and a babbling brook. The perfect retreat for artists and nature lovers.",
+        "location": "Smoky Mountains, Tennessee",
+        "rating": 4.7,
+        "activities": ["Wildflower walks", "Sketching", "Swimming", "Yoga"],
+        "amenities": [ "Hammock", "Outdoor bath"],
+        "capacity": "2 guests"
+    },
+    {
+        "id": 4,
+        "name": "Trickle Creek Ranch",
+        "image": "./assets/images/catalog/image4.jpg",
+        "price": "$36/night",
+        "description": "Experience authentic ranch life on a working cattle ranch. Ride horses, fish in the creek, and gather around the campfire under a canopy of stars.",
+        "location": "Big Sky, Montana",
+        "rating": 4.6,
+        "activities": ["Horseback riding", "Fly fishing", "Campfire cooking", "Hiking"],
+        "amenities": ["Bunk beds", "Wood stove", "Mess hall", "Outdoor fire pit"],
+        "capacity": "4 guests"
+    },
+    {
+        "id": 5,
+        "name": "The Hermitage Cabin",
+        "image": "./assets/images/catalog/image5.jpg",
+        "price": "$36/night",
+        "description": "A secluded off-grid cabin deep in the wilderness. Disconnect from the world and reconnect with nature in complete solitude.",
+        "location": "Olympic Peninsula, Washington",
+        "rating": 4.5,
+        "activities": ["Foraging", "Meditation", "Wildlife watching", "Trail hiking"],
+        "amenities": ["Solar power", "Rainwater collection", "Wood fireplace"],
+        "capacity": "2 guests"
+    },
+    {
+        "id": 6,
+        "name": "Kindred Spirits Cabin",
+        "image": "./assets/images/catalog/image6.jpg",
+        "price": "$36/night",
+        "description": "A romantic cabin nestled in an ancient redwood forest. Enjoy sipping hot cocoa on the porch while listening to the gentle rustle of towering trees.",
+        "location": "Humboldt County, California",
+        "rating": 4.9,
+        "activities": ["Redwood hikes", "Hot spring soaking", "Photography", "Picnicking"],
+        "amenities": [ "Fireplace", "Full kitchen", "King bed"],
+        "capacity": "2 guests"
+    },
+    {
+        "id": 7,
+        "name": "The Summit Cabin",
+        "image": "./assets/images/catalog/image7.jpg",
+        "price": "$36/night",
+        "description": "A modern cabin perched at the summit with 360-degree mountain views. Watch the sunrise and sunset from your private deck.",
+        "location": "Wasatch Range, Utah",
+        "rating": 4.8,
+        "activities": ["Skiing", "Snowshoeing", "Climbing", "Mountain yoga"],
+        "amenities": ["Radiant heating", "Modern bathroom", "Loft bedroom", "Panoramic windows"],
+        "capacity": "4 guests"
+    },
+    {
+        "id": 8,
+        "name": "Luxury Tiny Beach Cabin",
+        "image": "./assets/images/catalog/image8.jpg",
+        "price": "$36/night",
+        "description": "Fall asleep to the sound of waves in this beautifully designed beachside cabin. Steps away from white sand beaches and crystal clear water.",
+        "location": "Malibu, California",
+        "rating": 5.0,
+        "activities": ["Surfing", "Beachcombing", "Snorkeling", "Sunset sailing"],
+        "amenities": ["Ocean view deck", "Outdoor shower", "Mini bar", "Air conditioning"],
+        "capacity": "2 guests"
+    }
+]
